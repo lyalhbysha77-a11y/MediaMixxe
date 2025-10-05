@@ -1,0 +1,283 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/**الصفحة الاولى الواجهة رقم1*/
+
+.home{
+    background: url(a.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+
+
+.navbar{
+position: fixed;
+height: 80px;
+width: 100%;
+top: 0;
+left: 0;
+background: rgba(0,0,0,0.4);
+}
+
+
+.navbar .logo{
+width: 140px; 
+height: auto; 
+padding: 20px 100px;  
+}
+
+
+.navbar ul{
+float: right;  
+margin-right: 20px;
+direction: rtl;
+}
+
+
+
+.navbar ul li{
+ list-style: none;   
+ margin: 0 8px;
+ display: inline-block;
+ line-height: 80px;
+}
+
+
+
+.navbar ul li a{
+font-size: 20px; 
+color: white;
+padding: 6px 13px;
+text-decoration: none;
+transition: .4s;  
+}
+
+
+
+.navbar ul li a.active,
+.navbar ul li a:hover{
+background: #52b9ef; 
+border-radius: 10px;  
+}
+
+
+.home .center{
+position: absolute; 
+left: 50%;
+top: 55%;
+transform: translate(-50%,-50%);
+user-select: none;   
+}
+
+.center h1{
+color: white; 
+font-size: 70px;
+width: 900px;  
+font-weight: bold; 
+text-align: center;
+}
+
+.center h2{
+    color: white; 
+    font-size: 70px;
+    width: 885%px;  
+    margin-top: 10px;
+    font-weight: bold; 
+    text-align: center;
+    }
+
+.center button{
+margin: 50px;    
+}
+
+.buttons button{
+height: 50px;    
+width: 150px;
+font-size: 18px;
+font-weight: 600px;
+color: white;
+background: #234859;
+outline: none;
+cursor: pointer;
+border: 1px solid #52b9ef;
+border-radius: 25px;
+transition: .4s;
+}
+.buttons button:hover
+{background: #52b9ef}
+.buttons .btnl{margin-left: 25px;}
+/*انتهاء الواجهة الاولى*/
+/*بداية الواجهة الثانية*/
+.index-news{
+width: 1124px;
+transition: all 1.5;
+overflow: hidden;
+margin: auto;
+display: block;
+margin-top: 10%;
+}
+
+.contener{
+float: right;
+margin: 20px;
+display: flex;
+align-items: center;
+flex-direction: column;
+width: 240px;
+height: 320px;
+overflow: hidden;
+background: #fff;
+border-radius: 5px;
+box-shadow: 0 0 3px #00000073;
+transition: all 0.3s;
+}
+.contener:hover{
+transform: translateY(-15px);
+box-shadow: 0 11px 14px rgb(0 0 0 /25%),0 8px 20px rgb(0 0 0 /10%);
+}
+
+.img-contener{
+display: block;
+width: 100%;
+height: 140px;
+overflow: hidden;
+}
+.img-contener img{
+width: 100%;
+}
+
+.text-contener{
+display: flex;
+align-items: center;
+flex-direction: column;
+height: 110px;
+padding: 10px 20px;
+}
+.text-contener .title{
+padding: 0;
+margin: 10px;
+font-size: 20px;
+color: #0076b6;
+}
+.text-contener .span1{
+font-size: 13px;
+text-align: center;
+color: #373737;
+}
+
+.btn-contener .btn{
+width: 100%;
+padding: 6px 0;
+text-decoration: none;
+background: linear-gradient(125deg,#52b9ef 0% ,#0091a7 60%);
+color: white;
+border-radius: 6px;
+font-size: 14px;
+transition: all 0.3s;
+}
+.btn-contener .btn:hover{
+padding-left: 15px;
+}
+
+.center1 h1{
+color: #000;
+font-size: 50px;
+margin-top: 10px;
+font-weight: bold;
+text-align: center;
+background-color: dodgerblue;
+border-radius: 20px;
+}
+/*فولدر لتحت الصفحة*/
+footer{
+bottom: 0;
+left: 0;
+right: 0;
+background: #111;
+height: auto;
+width: 100vm;
+padding-top: 40px;
+color: #fff;
+margin-left: -17px;
+}
+.foter-content{
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+text-align: center;
+}
+.foter-content h2{
+font-size: 2,lrem;
+font-weight: 400;
+}
+.socials{
+list-style: none;
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 1rem 0 3rem 0;
+}
+.socials li{
+margin: 0 10px;
+}
+.socials a{
+text-decoration: none;
+color: #fff;
+border: 1.1px solid white;
+padding: 5px;
+border-radius: 50%;
+}
+.socials a:hover{color: #52b9ef;}
+.socials a i{
+font-size: 1.1rem;
+width: 20px;
+transition: color .4s ease;
+}
+
+
+.footer-bottom{
+background: #000;
+width: 100vw;
+padding: 20px;
+padding-bottom: 40px;
+text-align: center;
+}
+.footer-bottom p{
+float: left;
+font-size: 14px;
+}
+.footer-menu{
+float: right;
+}
+.footer-menu ul{
+display: flex;
+direction: rtl;
+}
+.footer-menu ul li{
+padding-right: 10px;
+display: block;
+}
+.footer-menu ul li a{
+color: white;
+text-decoration: none;
+}
+.footer-menu ul li a:hover{
+color: dodgerblue;
+}
+/*فولدر لتحت الصفحة*/
+
+
+/*نهاية الواجهة الثانية*/
+
+
+
+
+
+
+
+
+
+/**الصفحة الاولى الواجهة رقم1*/
